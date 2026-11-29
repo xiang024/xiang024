@@ -1,11 +1,12 @@
 
-# Applied Mathematics & High-Performance Computing
+# Mathematics & High-Performance Computing
 
-Graduate student in Applied Mathematics, currently
-an apprentice at BNP Paribas in Paris, France.
+Master's student in High-Performance Computing (HPC)
+with a Bachelor's degree in Mathematics.
 
-Interested in high-performance computing, numerical
-algorithms, GPU programming and quantitative finance.
+Interested in GPU computing, parallel and distributed
+systems, numerical algorithms, machine learning
+and quantitative finance.
 
 ## Selected Projects
 
